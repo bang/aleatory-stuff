@@ -1,0 +1,9 @@
+Host githubbang
+  User git
+  hostname github.com
+  IdentityFile ~/.ssh/id_ed25519
+
+Host githubjorteles
+  User git
+  hostname github.com
+  IdentityFile ~/.ssh/id_ed25519_002

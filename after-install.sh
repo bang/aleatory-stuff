@@ -11,10 +11,10 @@ neofetch \
 watchdog 
 echo "Done!"
 
-echo "Removing not-want shit!"
+echo "Removing packages nobody ask to install!"
 # Removing don't-ask-for-install packages from Linux
 # * is not working on zsh, I don't know why!
-/bin/bash -c "sudo apt purge -y thunderbird* libreoffice*"
+/bin/bash -c "sudo apt purge -y thunderbird* libreoffice* mintchat hexchat"
 echo "Done!"
 
 echo "Installing docker"
